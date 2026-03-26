@@ -46,7 +46,7 @@
     "zod-to-json-schema": "^3.25.1"
   },
   "devDependencies": {
-    "@shopify/api-codegen-preset": "^1.2.0",
+    "@shopify/api-codegen-preset": "^2.0.0",
     "@shopify/polaris-types": "^1.0.1",
     "@types/better-sqlite3": "^7.6.13",
     "@types/eslint": "^9.6.1",
